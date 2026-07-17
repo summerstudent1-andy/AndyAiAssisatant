@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ask the AI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loginScreen">
+      <div class="login-box">
+        <h1>Ask the AI</h1>
+        <button id="googleSignInBtn" type="button">Sign in with Google</button>
+      </div>
+    </div>
+
+    <main id="mainContent" class="app">
+      <aside class="sidebar" aria-label="Chat controls">
+        <div id="userBar" class="user-bar">
+          <span id="userName"></span>
+        </div>
+        <div class="sidebar-label">OPTION</div>
+        <button id="clearChat" type="button">Clear chat</button>
+        <button id="signOutBtn" type="button">Sign out</button>
+      </aside>
+
+      <div class="main-panel">
+        <header class="hero">
+          <h1>Ask the AI</h1>
+          <p>simple coding from an AI.</p>
+        </header>
+
+        <section id="aiResponse" class="response-area" aria-live="polite">
+          <p class="placeholder">Ask me anything about coding.</p>
+        </section>
+
+        <form class="chat-bar" id="chat-form">
+          <textarea id="userImput" rows="1" placeholder="Type your question..."></textarea>
+          <button id="askBtn" type="submit">Send</button>
+        </form>
+      </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
